@@ -7,7 +7,7 @@
 // (пишется service-role ключом, обычным клиентам недоступна — см. миграцию 20261117120000).
 import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
 
-const ALLOWED_ORIGINS = (Deno.env.get('ALLOWED_ORIGINS') ?? 'https://angrybambrbs.github.io')
+const ALLOWED_ORIGINS = (Deno.env.get('ALLOWED_ORIGINS') ?? 'https://angrybambrbs.github.io,https://clanpulse.eu.org')
   .split(',').map((s: string) => s.trim()).filter(Boolean);
 const RATE_LIMIT_PER_HOUR = Number(Deno.env.get('PARSE_RATE_LIMIT') ?? 15);
 
